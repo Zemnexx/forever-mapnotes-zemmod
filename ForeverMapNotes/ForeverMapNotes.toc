@@ -1,0 +1,36 @@
+## Interface: 16001
+## Title: |cff33ccffForever|rMapNotes (ZemMod)
+## Notes: Map notes for WoW Forever: ore veins, herbs, undiscovered flight paths, boats and zeppelins, fishing pools, treasures, rare mobs with drops for your class, library books and gathering routes. Shows crafting stations (anvils, forges, moonwells, cooking fires) and zone levels when you hover a zone on the world map.
+## Notes-ptBR: Notas de mapa para o WoW Forever: veios de minério, ervas, pontos de voo a descobrir, barcos e zepelins, cardumes de pesca, tesouros, mobs raros com os drops da sua classe, livros da biblioteca e rotas de coleta.
+## Notes-esES: Notas de mapa para WoW Forever: filones, hierbas, puntos de vuelo por descubrir, barcos y zepelines, bancos de peces, tesoros, monstruos raros con el botín de tu clase, libros de la biblioteca y rutas de recolección.
+## Notes-esMX: Notas de mapa para WoW Forever: filones, hierbas, puntos de vuelo por descubrir, barcos y zepelines, bancos de peces, tesoros, monstruos raros con el botín de tu clase, libros de la biblioteca y rutas de recolección.
+## Author: Siberiano12
+## Version: 1.7.0-zm8
+## IconTexture: Interface\Icons\INV_Misc_Map_01
+## SavedVariables: ForeverMapNotesDB
+## SavedVariablesPerCharacter: ForeverMapNotesCharDB
+## AddonCompartmentFunc: ForeverMapNotes_OnAddonCompartmentClick
+## AddonCompartmentFuncOnEnter: ForeverMapNotes_OnAddonCompartmentEnter
+## AddonCompartmentFuncOnLeave: ForeverMapNotes_OnAddonCompartmentLeave
+
+Edition.lua
+Locales.lua
+Data\Nodes.lua
+Data\Rares.lua
+Data\Flight.lua
+Data\Fishing.lua
+Data\Transport.lua
+Data\Books.lua
+Data\Stations.lua
+Data\ZoneLevels.lua
+Core.lua
+WorldMap.lua
+Levels.lua
+Pins.xml
+Minimap.lua
+Routes.lua
+Waypoint.lua
+Live.lua
+Stations.lua
+Menu.lua
+FilterPanel.lua

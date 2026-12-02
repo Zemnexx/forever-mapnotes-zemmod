@@ -1,0 +1,10 @@
+# The current build zip: rebuilt from ForeverMapNotes/ (HANDOFF §3). The original
+# 1.7.0 zip (the diff baseline) and the archived builds under archive/ stay in.
+/ForeverMapNotes-*-zm*.zip
+
+# Downloaded inputs the tools fetch again when missing (HANDOFF §2).
+tools/.cache/
+tools/.questiedb/
+
+__pycache__/
+*.pyc

@@ -1,0 +1,481 @@
+[
+  {
+    "station": "Master Forge",
+    "zone": null,
+    "x": null,
+    "y": null,
+    "spot": "Anywhere outdoors at a player camp: Blacksmithing 300 camp object placed beside a Campfire",
+    "sources": [
+      "https://www.warcrafttavern.com/forever/guides/blacksmithing/",
+      "https://www.wowhead.com/forever/guide/camping-overview-unlock-rewards",
+      "https://www.icy-veins.com/wow-forever/camping",
+      "https://www.wow-professions.com/forever/camping-guide",
+      "https://foreverchanges.pro/professions/camping",
+      "https://www.reddit.com/r/wowforever/comments/1x3frnz/crafting_and_placing_a_spinning_wheel_just_to/"
+    ],
+    "confidence": "described",
+    "spell_focus_id": 2261,
+    "camp_object_id": 612136,
+    "placement_spell_id": 1307261,
+    "notes": "No fixed world spawn in any source: a player-placed camp object (needs a Campfire nearby, outdoors, 'generally any outdoor world areas, besides major cities' per Icy Veins; lasts about 15 min). Recipes needing it: 65. Blueprint: source unknown. Wowhead Forever object page: 404 (object never recorded by Wowhead). Made from 1 Golem Heart, 5 Thorium Bar, 2 Rugged Leather; also gives the Sharpening Wheel Strength buff."
+  },
+  {
+    "station": "Spinning Wheel",
+    "zone": null,
+    "x": null,
+    "y": null,
+    "spot": "Anywhere outdoors at a player camp: Tailoring 140 camp object placed beside a Campfire",
+    "sources": [
+      "https://www.wowhead.com/forever/object=612123/spinning-wheel",
+      "https://foreverchanges.pro/tanning-rack",
+      "https://www.wowhead.com/forever/guide/camping-overview-unlock-rewards",
+      "https://www.icy-veins.com/wow-forever/camping",
+      "https://www.wow-professions.com/forever/camping-guide",
+      "https://foreverchanges.pro/professions/camping",
+      "https://www.reddit.com/r/wowforever/comments/1x3frnz/crafting_and_placing_a_spinning_wheel_just_to/"
+    ],
+    "confidence": "described",
+    "spell_focus_id": 2250,
+    "camp_object_id": 612123,
+    "placement_spell_id": 1307393,
+    "notes": "No fixed world spawn in any source: a player-placed camp object (needs a Campfire nearby, outdoors, 'generally any outdoor world areas, besides major cities' per Icy Veins; lasts about 15 min). Recipes needing it: 74. Blueprint: Happy Camper vendor, or Unstable Sentinel (City of Dalaran dungeon, Alterac Mountains). Wowhead Forever object page: 'The location of this object is unknown.' Added in patch 1.60.1. Made from 2 Simple Wood, 5 Bolt of Silk Cloth, 3 Fine Thread. foreverchanges: 'No fixed-world Tanning Racks or Spinning Wheels exist'."
+  },
+  {
+    "station": "Loom",
+    "zone": null,
+    "x": null,
+    "y": null,
+    "spot": "Anywhere outdoors at a player camp: Tailoring 300 camp object placed beside a Campfire",
+    "sources": [
+      "https://www.wowhead.com/forever/guide/professions/tailoring-overview-trainer-locations-recipes",
+      "https://www.wowhead.com/forever/guide/camping-overview-unlock-rewards",
+      "https://www.icy-veins.com/wow-forever/camping",
+      "https://www.wow-professions.com/forever/camping-guide",
+      "https://foreverchanges.pro/professions/camping",
+      "https://www.reddit.com/r/wowforever/comments/1x3frnz/crafting_and_placing_a_spinning_wheel_just_to/"
+    ],
+    "confidence": "described",
+    "spell_focus_id": 2265,
+    "camp_object_id": 612142,
+    "placement_spell_id": 1307255,
+    "notes": "No fixed world spawn in any source: a player-placed camp object (needs a Campfire nearby, outdoors, 'generally any outdoor world areas, besides major cities' per Icy Veins; lasts about 15 min). Recipes needing it: 43. Blueprint: source unknown. Wowhead Forever object page: 404 (object never recorded by Wowhead). Made from 1 Bottled Screams, 4 Bolt of Runecloth, 4 Simple Wood."
+  },
+  {
+    "station": "Sewing Machine",
+    "zone": null,
+    "x": null,
+    "y": null,
+    "spot": "Anywhere outdoors at a player camp: Leatherworking 300 camp object placed beside a Campfire",
+    "sources": [
+      "https://www.wowhead.com/forever/guide/camping-overview-unlock-rewards",
+      "https://www.icy-veins.com/wow-forever/camping",
+      "https://www.wow-professions.com/forever/camping-guide",
+      "https://foreverchanges.pro/professions/camping",
+      "https://www.reddit.com/r/wowforever/comments/1x3frnz/crafting_and_placing_a_spinning_wheel_just_to/"
+    ],
+    "confidence": "described",
+    "spell_focus_id": 2264,
+    "camp_object_id": 612140,
+    "placement_spell_id": 1307391,
+    "notes": "No fixed world spawn in any source: a player-placed camp object (needs a Campfire nearby, outdoors, 'generally any outdoor world areas, besides major cities' per Icy Veins; lasts about 15 min). Recipes needing it: 91. Blueprint: source unknown. Wowhead Forever object page: 404 (object never recorded by Wowhead). Made from 1 Undeath Engine, 5 Rugged Leather, 1 Rune Thread."
+  },
+  {
+    "station": "Tanning Rack",
+    "zone": null,
+    "x": null,
+    "y": null,
+    "spot": "Anywhere outdoors at a player camp: Leatherworking 140 camp object placed beside a Campfire",
+    "sources": [
+      "https://foreverchanges.pro/tanning-rack",
+      "https://www.wowhead.com/forever/guide/camping-overview-unlock-rewards",
+      "https://www.icy-veins.com/wow-forever/camping",
+      "https://www.wow-professions.com/forever/camping-guide",
+      "https://foreverchanges.pro/professions/camping",
+      "https://www.reddit.com/r/wowforever/comments/1x3frnz/crafting_and_placing_a_spinning_wheel_just_to/"
+    ],
+    "confidence": "described",
+    "spell_focus_id": 2249,
+    "camp_object_id": 612122,
+    "placement_spell_id": 1307395,
+    "notes": "No fixed world spawn in any source: a player-placed camp object (needs a Campfire nearby, outdoors, 'generally any outdoor world areas, besides major cities' per Icy Veins; lasts about 15 min). Recipes needing it: 48. Blueprint: Happy Camper vendor, or Razorclaw the Butcher (Shadowfang Keep). Wowhead Forever object page: 'The location of this object is unknown.'. Made from 5 Medium Leather, 3 Fine Thread, 2 Simple Wood."
+  },
+  {
+    "station": "Iron Oven",
+    "zone": null,
+    "x": null,
+    "y": null,
+    "spot": "Anywhere outdoors at a player camp: Cooking 300 camp object placed beside a Campfire",
+    "sources": [
+      "https://www.wowhead.com/forever/guide/camping-overview-unlock-rewards",
+      "https://www.icy-veins.com/wow-forever/camping",
+      "https://www.wow-professions.com/forever/camping-guide",
+      "https://foreverchanges.pro/professions/camping",
+      "https://www.reddit.com/r/wowforever/comments/1x3frnz/crafting_and_placing_a_spinning_wheel_just_to/"
+    ],
+    "confidence": "described",
+    "spell_focus_id": 2257,
+    "camp_object_id": 612132,
+    "placement_spell_id": 1307226,
+    "notes": "No fixed world spawn in any source: a player-placed camp object (needs a Campfire nearby, outdoors, 'generally any outdoor world areas, besides major cities' per Icy Veins; lasts about 15 min). Recipes needing it: 19. Blueprint: source unknown. Wowhead Forever object page: 404 (object never recorded by Wowhead). Wowhead tooltip: 'Requires a Cooking Fire nearby'."
+  },
+  {
+    "station": "Anarchist's Workbench",
+    "zone": null,
+    "x": null,
+    "y": null,
+    "spot": "Anywhere outdoors at a player camp: Engineering 300 camp object placed beside a Campfire",
+    "sources": [
+      "https://us.forums.blizzard.com/en/wow/t/anarchists-workbenchferal-engineers/2375504",
+      "https://www.wowhead.com/forever/guide/camping-overview-unlock-rewards",
+      "https://www.icy-veins.com/wow-forever/camping",
+      "https://www.wow-professions.com/forever/camping-guide",
+      "https://foreverchanges.pro/professions/camping",
+      "https://www.reddit.com/r/wowforever/comments/1x3frnz/crafting_and_placing_a_spinning_wheel_just_to/"
+    ],
+    "confidence": "described",
+    "spell_focus_id": 2267,
+    "camp_object_id": 612145,
+    "placement_spell_id": 1307174,
+    "notes": "No fixed world spawn in any source: a player-placed camp object (needs a Campfire nearby, outdoors, 'generally any outdoor world areas, besides major cities' per Icy Veins; lasts about 15 min). Recipes needing it: 19. Blueprint: source unknown. Wowhead Forever object page: 404 (object never recorded by Wowhead). Forum (Oct 10 2026): 'If it's in the game in a permanently static location, it's very well hidden.' The recipe tooltip ('...can often be found in dungeons or in the open world') is the generic retail GlobalString PROFESSIONS_REQUIREMENT_TABLE (ID 49997), not Forever-specific."
+  },
+  {
+    "station": "Arcane Forge",
+    "zone": null,
+    "x": null,
+    "y": null,
+    "spot": "Anywhere outdoors at a player camp: Enchanting 300 camp object placed beside a Campfire",
+    "sources": [
+      "https://www.wowhead.com/forever/guide/camping-overview-unlock-rewards",
+      "https://www.icy-veins.com/wow-forever/camping",
+      "https://www.wow-professions.com/forever/camping-guide",
+      "https://foreverchanges.pro/professions/camping",
+      "https://www.reddit.com/r/wowforever/comments/1x3frnz/crafting_and_placing_a_spinning_wheel_just_to/"
+    ],
+    "confidence": "described",
+    "spell_focus_id": 2266,
+    "camp_object_id": 612143,
+    "placement_spell_id": 1307176,
+    "notes": "No fixed world spawn in any source: a player-placed camp object (needs a Campfire nearby, outdoors, 'generally any outdoor world areas, besides major cities' per Icy Veins; lasts about 15 min). Recipes needing it: 10. Blueprint: source unknown. Wowhead Forever object page: 404 (object never recorded by Wowhead)."
+  },
+  {
+    "station": "Fermenter",
+    "zone": null,
+    "x": null,
+    "y": null,
+    "spot": "Anywhere outdoors at a player camp: Alchemy 140 camp object placed beside a Campfire",
+    "sources": [
+      "https://www.wowhead.com/forever/guide/camping-overview-unlock-rewards",
+      "https://www.icy-veins.com/wow-forever/camping",
+      "https://www.wow-professions.com/forever/camping-guide",
+      "https://foreverchanges.pro/professions/camping",
+      "https://www.reddit.com/r/wowforever/comments/1x3frnz/crafting_and_placing_a_spinning_wheel_just_to/"
+    ],
+    "confidence": "described",
+    "spell_focus_id": 2248,
+    "camp_object_id": 612120,
+    "placement_spell_id": 1307242,
+    "notes": "No fixed world spawn in any source: a player-placed camp object (needs a Campfire nearby, outdoors, 'generally any outdoor world areas, besides major cities' per Icy Veins; lasts about 15 min). Recipes needing it: 5. Blueprint: Happy Camper vendor, or Rath'mael (Ruins of Lordaeron dungeon). Wowhead Forever object page: 'The location of this object is unknown.'."
+  },
+  {
+    "station": "Molten Foundry",
+    "zone": null,
+    "x": null,
+    "y": null,
+    "spot": "Anywhere outdoors at a player camp: Mining 300 camp object placed beside a Campfire",
+    "sources": [
+      "https://www.wowhead.com/forever/guide/camping-overview-unlock-rewards",
+      "https://www.icy-veins.com/wow-forever/camping",
+      "https://www.wow-professions.com/forever/camping-guide",
+      "https://foreverchanges.pro/professions/camping",
+      "https://www.reddit.com/r/wowforever/comments/1x3frnz/crafting_and_placing_a_spinning_wheel_just_to/"
+    ],
+    "confidence": "described",
+    "spell_focus_id": 2259,
+    "camp_object_id": 612134,
+    "placement_spell_id": 1307264,
+    "notes": "No fixed world spawn in any source: a player-placed camp object (needs a Campfire nearby, outdoors, 'generally any outdoor world areas, besides major cities' per Icy Veins; lasts about 15 min). Recipes needing it: 1 (Smelt Heavy Thorium). Blueprint: source unknown. Wowhead Forever object page: 404 (object never recorded by Wowhead)."
+  },
+  {
+    "station": "Alchemy Laboratory (camp)",
+    "zone": null,
+    "x": null,
+    "y": null,
+    "spot": "Anywhere outdoors at a player camp: Alchemy 300 camp object placed beside a Campfire",
+    "sources": [
+      "https://www.wowhead.com/forever/guide/camping-overview-unlock-rewards",
+      "https://www.icy-veins.com/wow-forever/camping",
+      "https://www.wow-professions.com/forever/camping-guide",
+      "https://foreverchanges.pro/professions/camping",
+      "https://www.reddit.com/r/wowforever/comments/1x3frnz/crafting_and_placing_a_spinning_wheel_just_to/"
+    ],
+    "confidence": "described",
+    "spell_focus_id": 2263,
+    "camp_object_id": 612139,
+    "placement_spell_id": 1307172,
+    "notes": "No fixed world spawn in any source: a player-placed camp object (needs a Campfire nearby, outdoors, 'generally any outdoor world areas, besides major cities' per Icy Veins; lasts about 15 min). Recipes needing it: 0 on new focus 2263; the 15 flask/transmute recipes still need Classic focus 663 'Alchemy Lab'. Blueprint: source unknown. Wowhead Forever object page: not checked. Warcraft Tavern: in vanilla the only Alchemy Labs were inside Scholomance and Blackwing Lair. Icy Veins says the camp lab allows recipes that require an Alchemy Lab (e.g. Flasks); unverified which focus the camp object provides."
+  },
+  {
+    "station": "Arcane Salvager",
+    "zone": null,
+    "x": null,
+    "y": null,
+    "spot": "Anywhere outdoors at a player camp: Enchanting 140 camp object placed beside a Campfire",
+    "sources": [
+      "https://www.wowhead.com/forever/guide/camping-overview-unlock-rewards",
+      "https://www.icy-veins.com/wow-forever/camping",
+      "https://www.wow-professions.com/forever/camping-guide",
+      "https://foreverchanges.pro/professions/camping",
+      "https://www.reddit.com/r/wowforever/comments/1x3frnz/crafting_and_placing_a_spinning_wheel_just_to/"
+    ],
+    "confidence": "described",
+    "spell_focus_id": 2256,
+    "camp_object_id": 612130,
+    "placement_spell_id": 1307223,
+    "notes": "No fixed world spawn in any source: a player-placed camp object (needs a Campfire nearby, outdoors, 'generally any outdoor world areas, besides major cities' per Icy Veins; lasts about 15 min). Recipes needing it: 0. Blueprint: Happy Camper vendor, or Rath'mael (Ruins of Lordaeron) / Shade of the Archmage (City of Dalaran); sources disagree. Wowhead Forever object page: 'The location of this object is unknown.'. Better disenchanting yields from Enchanting 225, not recipes."
+  },
+  {
+    "station": "Seed Hybridizer",
+    "zone": null,
+    "x": null,
+    "y": null,
+    "spot": "Anywhere outdoors at a player camp: Herbalism 300 camp object placed beside a Campfire",
+    "sources": [
+      "https://www.wowhead.com/forever/guide/camping-overview-unlock-rewards",
+      "https://www.icy-veins.com/wow-forever/camping",
+      "https://www.wow-professions.com/forever/camping-guide",
+      "https://foreverchanges.pro/professions/camping",
+      "https://www.reddit.com/r/wowforever/comments/1x3frnz/crafting_and_placing_a_spinning_wheel_just_to/"
+    ],
+    "confidence": "described",
+    "spell_focus_id": 2258,
+    "camp_object_id": null,
+    "placement_spell_id": 1307387,
+    "notes": "No fixed world spawn in any source: a player-placed camp object (needs a Campfire nearby, outdoors, 'generally any outdoor world areas, besides major cities' per Icy Veins; lasts about 15 min). Recipes needing it: 0. Blueprint: source unknown. Wowhead Forever object page: not checked. Placement spell summons a creature (260105), not an object; upgrades the Greenhouse."
+  },
+  {
+    "station": "Anvil (camp version)",
+    "zone": null,
+    "x": null,
+    "y": null,
+    "spot": "Anywhere outdoors at a player camp: Blacksmithing 140 camp object placed beside a Campfire",
+    "sources": [
+      "https://foreverchanges.pro/item/273086/blueprint-anvil",
+      "https://www.warcrafttavern.com/forever/guides/camping-objects-buffs/",
+      "https://www.wowhead.com/forever/guide/camping-overview-unlock-rewards",
+      "https://www.icy-veins.com/wow-forever/camping",
+      "https://www.wow-professions.com/forever/camping-guide",
+      "https://foreverchanges.pro/professions/camping",
+      "https://www.reddit.com/r/wowforever/comments/1x3frnz/crafting_and_placing_a_spinning_wheel_just_to/"
+    ],
+    "confidence": "described",
+    "spell_focus_id": 1,
+    "camp_object_id": 612125,
+    "placement_spell_id": 1307175,
+    "notes": "No fixed world spawn in any source: a player-placed camp object (needs a Campfire nearby, outdoors, 'generally any outdoor world areas, besides major cities' per Icy Veins; lasts about 15 min). Recipes needing it: ordinary Anvil-focus recipes. Blueprint: Happy Camper vendor, or Gilnid (The Deadmines). Wowhead Forever object page: 'The location of this object is unknown.'. An extra Anvil for camps; Warcraft Tavern: 'Anvils are found near Blacksmithing trainers in cities and towns.'"
+  },
+  {
+    "station": "Crusader's Loom",
+    "zone": "Eastern Plaguelands",
+    "x": 94.0,
+    "y": 83.0,
+    "spot": "New Avalon (Season of Discovery area), inside the building with Taylor Stitchings, the tailoring supplies vendor",
+    "sources": [
+      "https://www.warcrafttavern.com/wow-classic-sod/guides/new-avalon-scarlet-uniform-guide/",
+      "https://warcraft.wiki.gg/wiki/Crusader%27s_Loom",
+      "https://www.icy-veins.com/wow-forever/news/wow-forever-is-hiding-instance-portals-nobody-can-enter-yet/"
+    ],
+    "confidence": "coords",
+    "spell_focus_id": 2230,
+    "notes": "SoD coordinates (patch 1.15.7) on the Era/SoD Eastern Plaguelands map. In Forever New Avalon is visible but cannot be entered: Icy Veins says you get sent back to Light's Hope Chapel. Unusable in Forever. Recipes: 8 Scarlet Augur's patterns. Forever's EPL map has a different world rectangle; converted (inferred) Forever-map position about 82.9, 71.0."
+  },
+  {
+    "station": "Crusader's Tanning Rack",
+    "zone": "Eastern Plaguelands",
+    "x": 94.0,
+    "y": 93.0,
+    "spot": "New Avalon (Season of Discovery area), in the building where Tanya Hyde sells leatherworking supplies",
+    "sources": [
+      "https://www.warcrafttavern.com/wow-classic-sod/guides/new-avalon-scarlet-uniform-guide/",
+      "https://warcraft.wiki.gg/wiki/Crusader's_Tanning_Rack",
+      "https://www.icy-veins.com/wow-forever/news/wow-forever-is-hiding-instance-portals-nobody-can-enter-yet/"
+    ],
+    "confidence": "coords",
+    "spell_focus_id": 2231,
+    "notes": "SoD location; New Avalon cannot be entered in Forever. Recipes: Scarlet Infiltrator's (leather) and Scarlet Huntsman (mail). Converted (inferred) Forever-map position about 82.9, 80.0."
+  },
+  {
+    "station": "Radiant Forge",
+    "zone": "Eastern Plaguelands",
+    "x": 98.0,
+    "y": 76.0,
+    "spot": "New Avalon (Season of Discovery area), in the building with the Smith, the blacksmithing supplies vendor",
+    "sources": [
+      "https://www.warcrafttavern.com/wow-classic-sod/guides/new-avalon-scarlet-uniform-guide/",
+      "https://warcraft.wiki.gg/wiki/Radiant_Forge",
+      "https://www.wowhead.com/forever/item=238322/plans-scarlet-soldiers-helmet"
+    ],
+    "confidence": "coords",
+    "spell_focus_id": 2232,
+    "notes": "SoD location; New Avalon cannot be entered in Forever. Wowhead Forever: Plans: Scarlet Soldier's Helmet 'This item is not available to players'. Recipes: 8 Scarlet Soldier's plans. Converted (inferred) Forever-map position about 86.5, 64.7."
+  },
+  {
+    "station": "Happy Camper (blueprint vendor, not a station)",
+    "zone": "Dun Morogh",
+    "x": 51.6,
+    "y": 40.0,
+    "spot": "Gates of Ironforge, just outside the city; title <PTR Camping Vendor>; sells all 13 skill-140 Blueprints (Anvil, Arcane Salvager, Cookie's Feast, Fermenter, Field Guide, Fishing Rack, Greenhouse, Journeyman Campfire, Repair Bot, Rock Garden, Spinning Wheel, Tanning Rack, Toxin Study)",
+    "sources": [
+      "https://foreverchanges.pro/tanning-rack",
+      "https://foreverchanges.pro/item/273086/blueprint-anvil",
+      "https://warcraft.wiki.gg/wiki/Happy_Camper"
+    ],
+    "confidence": "coords",
+    "notes": "NPC 277945. foreverchanges: 15s each; Warcraft Wiki: 13s 50c each, 'Patch 1.60.1 (2026-11-04): Added'. Wowhead's Forever NPC page says 'This NPC is not in game', so live presence is not fully confirmed."
+  },
+  {
+    "station": "Happy Camper (blueprint vendor, not a station)",
+    "zone": "Durotar",
+    "x": 45.3,
+    "y": 12.6,
+    "spot": "Just outside Orgrimmar (Horde-side copy of the same vendor)",
+    "sources": [
+      "https://forever-tavern.com/npcs/classic/277945-happy-camper/",
+      "https://warcraft.wiki.gg/wiki/Happy_Camper",
+      "https://foreverdb.net/vendors"
+    ],
+    "confidence": "coords",
+    "notes": "Coordinates only from forever-tavern.com (it flags them as needing confirmation); Warcraft Wiki confirms 'Durotar just outside Orgrimmar'."
+  },
+  {
+    "station": "Merchant's Favor trade camp, Alliance (Azeroth Commerce Authority) - no stations reported",
+    "zone": "Redridge Mountains",
+    "x": 10.5,
+    "y": 72.7,
+    "spot": "Three Corners, west edge of Redridge; crate hand-in (Marcy Baker) and one recipe vendor per profession",
+    "sources": [
+      "https://foreverchanges.pro/merchants-favor",
+      "https://www.wow-professions.com/forever/merchants-favor-durotar-supply-azeroth-commerce",
+      "https://www.wowhead.com/forever/guide/professions/tailoring-overview-trainer-locations-recipes"
+    ],
+    "confidence": "coords",
+    "notes": "Wowhead: tailoring vendor Mivin Shadowweave at 10.0, 73.0. No source mentions any crafting station at the camp."
+  },
+  {
+    "station": "Merchant's Favor trade camp, Horde (Durotar Supply and Logistics) - no stations reported",
+    "zone": "The Barrens",
+    "x": 49.7,
+    "y": 29.4,
+    "spot": "Just outside the west gate of the Crossroads; crate hand-in (Dokimi) and one recipe vendor per profession",
+    "sources": [
+      "https://foreverchanges.pro/merchants-favor",
+      "https://www.wow-professions.com/forever/merchants-favor-durotar-supply-azeroth-commerce"
+    ],
+    "confidence": "coords",
+    "notes": "No source mentions any crafting station at the camp."
+  },
+  {
+    "station": "Campfire (camp hub; 'Camping Fire' focus 2341 that every camp feature needs)",
+    "zone": null,
+    "x": null,
+    "y": null,
+    "spot": "Player-placed anywhere outdoors except major cities; from a Basic (Cooking 1, 3 features), Journeyman (5) or Expert (10) Campfire Kit; burns about 15 min; also works as a cooking fire",
+    "sources": [
+      "https://www.wowhead.com/forever/guide/camping-overview-unlock-rewards",
+      "https://www.icy-veins.com/wow-forever/camping",
+      "https://foreverchanges.pro/professions/camping",
+      "https://allthings.how/wow-forever-camping-guide-campfires-buffs-and-profession-items/"
+    ],
+    "confidence": "described",
+    "spell_focus_id": 2341,
+    "camp_object_ids": {
+      "Basic Campfire (spell 1307227)": [
+        529161,
+        573022,
+        529148,
+        706992
+      ],
+      "Journeyman Campfire (spell 1307252)": [
+        630660,
+        630674,
+        529148,
+        706993
+      ],
+      "Expert Campfire (spell 1307237)": [
+        650137,
+        650136,
+        529148,
+        706994
+      ]
+    },
+    "notes": "Object IDs are what the placement spells summon (wago SpellEffect, build 1.60.1.70862); which one carries focus 2341 vs Cooking Fire focus 4 is not in client data. Client errors: 'You cannot place a new campfire within 100 yards of an existing campfire.', 'You cannot place a feature that close to a creature or object.', 'No room for more features at this camp.', 'This camp already has that feature.' Sources disagree on burn time (15 min foreverchanges, 10 min Warcraft Tavern) and kit skill levels (Journeyman 90 or 140, Expert 200 or 220)."
+  },
+  {
+    "station": "Library Shelf (Mage camp object, not a crafting station)",
+    "zone": null,
+    "x": null,
+    "y": null,
+    "spot": "Summons a bookshelf next to a Campfire so the camp counts as a library for the Mage Study/Comprehension feature",
+    "sources": [
+      "https://www.zockify.com/forever/mage/comprehension/"
+    ],
+    "confidence": "described",
+    "camp_object_id": 651948,
+    "placement_spell_id": 1302502,
+    "notes": "Mage-only, outdoors, out of combat, 10 s cast, 15 min. How it is learned is unknown. Fixed libraries per zockify: Wizard's Sanctum (Mage Tower), Mage Quarter, Stormwind City; inner ring of the Magic Quarter, Undercity. Client data gives it the same object ID as the Mana Well (651948)."
+  },
+  {
+    "station": "Scarlet Banner (cosmetic camp object, not a crafting station)",
+    "zone": null,
+    "x": null,
+    "y": null,
+    "spot": "Decoration only; takes a camp slot for 15 min. Earned from a puzzle: four grave Echoes, then four busts in Scarlet Monastery Library",
+    "sources": [
+      "https://www.warcrafttavern.com/forever/guides/scarlet-banner/",
+      "https://foreverchanges.pro/scarlet-banner",
+      "https://www.wowhead.com/forever/guide/collections/scarlet-banner-puzzle-locations"
+    ],
+    "confidence": "described",
+    "camp_object_id": 665365,
+    "placement_spell_id": 1303543,
+    "notes": "The two guides list the bust order differently."
+  },
+  {
+    "station": "Scarlet Banner puzzle: Arathi Echo grave",
+    "zone": "Arathi Highlands",
+    "x": 62.2,
+    "y": 54.5,
+    "spot": "Behind the barn at Go'Shek Farm",
+    "sources": [
+      "https://www.warcrafttavern.com/forever/guides/scarlet-banner/",
+      "https://foreverchanges.pro/scarlet-banner"
+    ],
+    "confidence": "coords",
+    "notes": "Puzzle spot, not a station."
+  },
+  {
+    "station": "Scarlet Banner puzzle: Theramore Echo grave",
+    "zone": "Dustwallow Marsh",
+    "x": 63.7,
+    "y": 42.4,
+    "spot": "Graveyard by the road north of Theramore, across the bridge from Theramore Isle",
+    "sources": [
+      "https://www.warcrafttavern.com/forever/guides/scarlet-banner/",
+      "https://foreverchanges.pro/scarlet-banner"
+    ],
+    "confidence": "coords",
+    "notes": "Puzzle spot, not a station."
+  },
+  {
+    "station": "Scarlet Banner puzzle: Swamp Echo grave",
+    "zone": "Swamp of Sorrows",
+    "x": 16.8,
+    "y": 53.6,
+    "spot": "By a tree at Splinterspear Junction, where the road from Deadwind Pass enters",
+    "sources": [
+      "https://www.warcrafttavern.com/forever/guides/scarlet-banner/",
+      "https://foreverchanges.pro/scarlet-banner"
+    ],
+    "confidence": "coords",
+    "notes": "Puzzle spot, not a station. foreverchanges gives 16.8, 53.8."
+  }
+]
